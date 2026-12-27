@@ -8,7 +8,7 @@ list_text: >-
   The reboot of a racing franchise: an arcade racer with a story, fighting-game
   mechanics and a '90s anime look. Its UI had to be built from a blank canvas,
   with an identity of its own.
-list_image: /img/s_menu.jpg
+list_image: /img/Cover.webp
 lede: >-
   The reboot of a racing franchise: an arcade racer with a story, fighting-game
   mechanics and a '90s anime look. Its UI had to be built from a blank canvas,
