@@ -48,7 +48,8 @@ sections:
   label: Analysis
   frames:
   - title: Interaction analysis
-    text: How people view, scroll and click on BancaIfis.com, page by page.
+    text: How people view, scroll and click on BancaIfis.com, page by page. Original
+      deliverable, in Italian.
     image: /img/banca.jpg
     video: ''
     alt: Hotjar analysis of viewing, scrolling and clicking on BancaIfis.com
@@ -61,7 +62,7 @@ sections:
     pins: []
   - title: Actionable solutions
     text: An overview of the analysis, and the map of actionable solutions for the
-      website redesign.
+      website redesign. Original deliverable, in Italian.
     image: /img/banca2.jpg
     video: ''
     alt: Overview of the analysis and the map of actionable solutions
