@@ -107,7 +107,7 @@ eleventyExcludeFromCollections: true
     <div>
       <span class="m kind">{{ h.talk.kind }}</span>
       <h2 class="h" id="th">{{ h.talk.title }}</h2>
-      <p style="margin:0 0 22px;max-width:52ch;font-size:17px">{{ h.talk.text | mdi | safe }}</p>
+      <p style="margin:0 0 22px;font-size:17px">{{ h.talk.text | mdi | safe }}</p>
       <dl><dt>Where</dt><dd>{{ h.talk.where }}</dd><dt>When</dt><dd>{{ h.talk.when }}</dd><dt>Language</dt><dd>{{ h.talk.language }}</dd></dl>
       <a class="cta" href="{{ h.talk.slides_url }}" target="_blank" rel="noopener" style="margin-top:26px"><span>View the slides</span><i>{{ ic.arrow() }}</i></a>
     </div>

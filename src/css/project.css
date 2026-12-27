@@ -9,7 +9,7 @@
 .crumb:hover{color:var(--red2)}
 .top{padding:clamp(28px,4vw,56px) clamp(20px,3.5vw,48px)}
 .top h1{position:relative;margin:0;font-size:clamp(60px,9vw,148px);font-weight:900;width:fit-content;max-width:100%}
-.top .lede{margin:28px 0 0;font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:56ch;font-weight:500}
+.top .lede{margin:28px 0 0;font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:72ch;font-weight:500}
 .specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .specs div{padding:18px clamp(20px,3.5vw,48px) 20px 0;margin-left:clamp(20px,3.5vw,48px)}
 .specs div+div{border-left:1px solid var(--line);padding-left:20px;margin-left:0}
@@ -24,7 +24,7 @@
 .slot b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
 .two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,3.5vw,56px);padding:clamp(28px,4vw,56px) clamp(20px,3.5vw,48px)}
 .two h2{margin:0;font-size:clamp(44px,5vw,76px)}
-.two .body p{margin:0 0 14px;font-size:17px;max-width:62ch}
+.two .body p{margin:0 0 14px;font-size:17px;max-width:80ch}
 .two .body ul{margin:0;padding:0;list-style:none;border-top:1.5px solid var(--ink)}
 .two .body li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
 .two .body li .m{color:var(--red2)}
@@ -48,7 +48,7 @@ video{max-width:100%}
 .fig .im .box em{position:absolute;left:-1.5px;top:-25px;background:var(--red2);color:#fff;font:600 11px/1 "IBM Plex Mono",monospace;font-style:normal;padding:6px 7px}
 .fig figcaption{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,3.5vw,56px);margin-top:18px}
 .fig figcaption b{font:800 28px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.02em}
-.fig figcaption p{margin:0;max-width:62ch}
+.fig figcaption p{margin:0;max-width:80ch}
 .fig figcaption ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .fig figcaption li{border:1px solid var(--line);padding:6px 10px;font-size:14.5px;background:#fff}
 @media(max-width:900px){.fig figcaption{grid-template-columns:minmax(0,1fr);gap:10px}}
