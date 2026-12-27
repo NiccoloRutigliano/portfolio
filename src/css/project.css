@@ -16,8 +16,9 @@
 .specs dt{font:600 11.5px/1.2 "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
 .specs dd{margin:0;font-weight:500}
 @media(max-width:800px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs div:nth-child(3){border-left:0;padding-left:0;margin-left:clamp(20px,3.5vw,48px)}.specs div:nth-child(n+3){border-top:1px solid var(--line)}}
-.cover{position:relative;margin:0;background:#11161a}
-.cover img,.cover video{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;margin-inline:auto}
+.cover{position:relative;margin:0;padding:clamp(20px,3vw,40px) clamp(20px,3.5vw,48px);border-top:1px solid var(--line);display:flex;justify-content:center}
+.cover img,.cover video{display:block;width:auto;max-width:100%;height:auto;max-height:min(60vh,640px);object-fit:contain}
+.cover .tag{color:var(--mute)!important}
 .cover .tag{position:absolute;right:16px;top:16px;color:#fff}
 .slot{display:grid;place-items:center;min-height:clamp(220px,32vw,460px);background:repeating-linear-gradient(0deg,transparent 0 23px,rgba(0,30,37,.06) 23px 24px),#ebe4d9;color:var(--mute);text-align:center;padding:24px}
 .slot b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
