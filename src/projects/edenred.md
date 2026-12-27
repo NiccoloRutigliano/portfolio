@@ -5,7 +5,7 @@ group: assist
 time: 3 months
 kicker: Assist Digital · B2B portal
 list_text: Customer Portal redesign, from discovery to delivery.
-list_image: /img/Preview.webp
+list_image: /img/edenred-cover.webp
 lede: 'Redesign of the B2B portal where companies buy and manage corporate welfare
   products: meal vouchers, gift vouchers and fuel cards.'
 specs:
@@ -21,16 +21,21 @@ featured: true
 feature:
   kind: Assist Digital · B2B portal
   title: 'Edenred: a welfare portal rebuilt around self-service'
-  image: /img/Title.png
-  image_alt: 'Edenred: a welfare portal rebuilt around self-service'
-  frame_label: Customer Portal flows
-  contain: true
+  image: /img/edenred-cover.webp
+  image_alt: 'Edenred Customer Portal: a concept diagram of the main flows, with self-service
+    highlighted'
+  frame_label: Customer Portal · main flows
+  contain: false
   challenge: Redesign the portal where companies buy and manage meal vouchers, gift
     vouchers and fuel cards.
   did: Operator shadowing, interviews and focus groups; card sorting and co-design;
     think-aloud tests; UX/UI pages, specs and user flows.
   outcome: A clearer way for client companies to buy and manage their vouchers, with
     self-service paths at the centre. The new portal went live.
+  pins:
+  - x: 63
+    y: 38
+    text: 'Every flow mapped before any screen: purchase, management, self-service.'
 sections:
 - type: text
   label: Challenge

@@ -30,12 +30,12 @@ eleventyExcludeFromCollections: true
   {%- for p in featured %}{% set f = p.data.feature %}
   <article class="case{% if loop.index is even %} flip{% endif %}" data-reveal>
     <div>
-      <a class="shot" href="{{ p.url }}" aria-label="Open the {{ p.data.title }} case study">{{ ic.media(f.image, f.image_alt, f.video, "background:#fff;object-fit:contain" if f.contain else "") }}<span class="box" aria-hidden="true"><i></i><i></i><i></i><i></i><em>Frame · {{ f.frame_label }}</em></span></a>
-      {{ ic.pins(f.pins or [], pinNo) }}{% set pinNo = pinNo + (f.pins or []).length %}
+      <div class="sw"><a class="shot" href="{{ p.url }}" aria-label="Open the {{ p.data.title }} case study">{{ ic.media(f.image, f.image_alt, f.video, "background:#fff;object-fit:contain" if f.contain else "") }}<span class="box" aria-hidden="true"><i></i><i></i><i></i><i></i><em>Frame · {{ f.frame_label }}</em></span></a>
+      {{ ic.pins(f.pins or [], pinNo) }}{% set pinNo = pinNo + (f.pins or []).length %}</div>
       {%- if f.strip and f.strip.length %}<div class="strip">{% for s in f.strip %}<img src="{{ s.image }}" alt="{{ s.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
     </div>
     <div>
-      <div class="meta m"><span class="n">{{ loop.index }} / {{ featured.length }}</span><span>{{ f.kind }}</span><span>{{ p.data.time }}</span></div>
+      <div class="meta m"><span class="n">{{ loop.index }} / {{ featured.length }}</span><span>{{ f.kind }} · {{ p.data.time }}</span></div>
       <h3 class="h">{{ f.title }}</h3>
       <dl>
         <div><dt>Challenge</dt><dd>{{ f.challenge | md | safe }}</dd></div>
