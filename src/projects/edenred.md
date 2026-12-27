@@ -1,6 +1,6 @@
 ---
 title: Edenred
-order: 5
+order: 6
 group: assist
 time: 3 months
 kicker: Assist Digital · B2B portal

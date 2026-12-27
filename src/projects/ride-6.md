@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 2
 group: milestone
 title: RIDE 6
 time: '2024'

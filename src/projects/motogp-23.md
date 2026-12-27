@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 4
 group: milestone
 title: MotoGP 23
 time: 2022–2023
