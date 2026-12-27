@@ -99,15 +99,6 @@ sections:
     - TV graphics
     - Restyling
     pins: []
-  - title: Mode hub
-    text: A mode hub with settings and rider on one screen.
-    image: /img/mgp24-mode-hub.webp
-    video: ''
-    alt: MotoGP 24 Time Trial hub
-    frame_label: Mode hub
-    size: medium
-    tags: []
-    pins: []
   - title: Race HUD
     text: 'A HUD that reads like the broadcast: timing tower, gaps and lap times.'
     image: /img/mgp24-hud.webp
