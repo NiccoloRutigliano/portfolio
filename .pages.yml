@@ -120,6 +120,14 @@ content:
               - { name: video, label: Video (mp4, optional), type: file, options: { media: images } }
               - { name: alt, label: Description, type: string }
               - { name: frame_label, label: Frame label on hover, type: string }
+              - name: size
+                label: "Display size (images are never enlarged beyond their real size)"
+                type: select
+                options:
+                  values:
+                    - { value: full, label: "Full width" }
+                    - { value: medium, label: "Medium (max 760 px)" }
+                    - { value: small, label: "Small (max 480 px)" }
               - { name: tags, label: Tags, type: string, list: true }
               - name: pins
                 label: Note pins

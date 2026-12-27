@@ -41,7 +41,7 @@ layout: base.njk
   <div class="phases" style="--n:{{ s.phases.length }};margin-top:clamp(24px,3vw,40px)">{% for ph in s.phases %}<section><span class="m" style="color:var(--red2)">{{ loop.index | pad2 }}</span><h3 class="h">{{ ph.title }}</h3><ol>{% for it in ph.items %}<li>{{ it | mdi | safe }}</li>{% endfor %}</ol></section>{% endfor %}</div>
   {%- elif s.type == "gallery" %}
   {%- for f in s.frames %}
-  <figure class="fig" data-reveal>
+  <figure class="fig{% if f.size and f.size != 'full' %} fig-{{ f.size }}{% endif %}" data-reveal>
     {%- if f.image or f.video %}
     <div class="im">{{ ic.media(f.image, f.alt, f.video) }}<span class="box" aria-hidden="true"><em>Frame · {{ f.frame_label or f.title }}</em></span>{{ ic.pins(f.pins or []) }}</div>
     {%- else %}

@@ -70,6 +70,7 @@ sections:
   - title: Experience flows
     text: An overview of the experience flows designed for the new portal.
     image: /img/edenred.jpg
+    size: medium
     video: ''
     alt: User experience flows for the new Edenred Customer Portal
     frame_label: Customer Portal flows
