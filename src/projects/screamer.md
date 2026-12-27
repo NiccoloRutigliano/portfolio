@@ -32,15 +32,6 @@ feature:
   image_alt: The Menu and navigation showcase in Screamer
   frame_label: The Menus
   contain: false
-  pins:
-    - x: 6
-      y: 16
-      text: Focus-centered design, animated layering, navigation flow.
-    - x: 58
-      y: 64
-      text: >-
-        Irregular but clear layouts, intuitive and simple AI, consistent,
-        scalable and modular design.
   strip:
     - image: /img/s_menu.jpg
       alt: Screamer main menu
@@ -167,9 +158,9 @@ sections:
       2026.
 
 
-      The UI system designed from a blank canvas shipped in the final game:
-      main menu, The Tournament and the race HUD share one identity and one set
-      of modular components.
+      The UI system designed from a blank canvas shipped in the final game: main
+      menu, The Tournament and the race HUD share one identity and one set of
+      modular components.
   - type: points
     label: Learnings
     heading: What I learned
