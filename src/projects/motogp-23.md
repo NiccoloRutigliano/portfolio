@@ -1,12 +1,15 @@
 ---
 order: 3
-title: MotoGP 23
 group: milestone
+title: MotoGP 23
 time: 2022–2023
 kicker: Milestone · Racing game
-list_text: 'A full UI reboot: new menus and a new career mode.'
-list_image: ''
-lede: 'A full UI reboot: new menus and a new career mode.'
+list_text: 'My first Milestone project: a total UI reboot and a dedicated UI for the
+  new career.'
+list_image: /img/mgp23-preview.webp
+list_contain: false
+lede: 'My first project at Milestone: a total reboot of menus and UI compared to the
+  previous title, and in parallel a dedicated UI for the completely reworked career.'
 specs:
 - label: Studio
   value: Milestone
@@ -14,40 +17,81 @@ specs:
   value: UX/UI Designer
 - label: Time
   value: 2022–2023
-- label: Tools
-  value: '[[Tools]]'
-cover: ''
-cover_video: ''
-cover_alt: ''
-featured: false
+- label: Scope
+  value: Menus, navigation, career UI
+cover: /img/mgp23-cover.webp
+cover_alt: MotoGP 23 cover art
 sections:
 - type: text
   label: Challenge
-  heading: Challenge
-  body: '[[Why the reboot, and what it had to fix]]'
+  heading: A total reboot
+  body: Rethink menus and UI from the ground up compared to the previous title. At
+    the same time the career system was being completely reworked, and it needed a
+    UI of its own.
+- type: phases
+  label: Process
+  heading: Three threads, one release
+  phases:
+  - title: Reboot
+    items:
+    - A minimal style and navigation
+    - Simple, short navigation flows
+  - title: Guide
+    items:
+    - Innovative visual assistance elements
+    - Guidance that stays visually simple
+  - title: Career
+    items:
+    - Complete rework of the career system
+    - A dedicated UI built around it
 - type: gallery
-  label: Key screens
+  label: Menus
   frames:
-  - title: Menus
-    text: '[[What changed and why]]'
-    image: ''
+  - title: Main menu
+    text: Minimal tiles, one level at a time, with visual assistance that guides without
+      adding noise.
+    image: /img/mgp23-menu.webp
     video: ''
-    alt: ''
-    frame_label: Menus
-    tags: []
-    pins: []
-  - title: Career mode
-    text: '[[What changed and why]]'
-    image: ''
+    alt: MotoGP 23 single player menu with Quick modes, Career and Training
+    frame_label: Main menu
+    size: full
+    tags:
+    - Minimal navigation
+    - Visual assistance
+    pins:
+    - x: 2
+      y: 74
+      text: 'One row of choices: the focused tile opens its own options, nothing more.'
+    - x: 18
+      y: 8
+      text: Top tabs split the game into a few clear areas.
+  - title: Rider selection
+    text: A list on the left, the rider and the team in focus on the right.
+    image: /img/mgp23-rider-select.webp
     video: ''
-    alt: ''
-    frame_label: Career mode
-    tags: []
+    alt: MotoGP 23 Moto2 official riders selection screen
+    frame_label: Rider selection
+    size: full
+    tags:
+    - Focus-centered
+    - Simple flows
     pins: []
 - type: text
   label: Outcome
-  heading: Outcome & learnings
-  body: '[[Result, and one thing you learned]]'
+  heading: Outcome
+  body: A new, minimal UI and navigation for the series, with visual assistance built
+    into the menus, simple flows and a dedicated UI for the new career.
+- type: points
+  label: Learnings
+  heading: What I learned
+  points:
+  - title: Minimal is not empty
+    text: 'A clean UI still has to guide: visual assistance does that work quietly.'
+  - title: Simple flows, simple screens
+    text: Cutting steps from a flow did more for clarity than any visual polish.
+  - title: New systems need their own UI
+    text: A reworked career could not live in menus designed for the old one.
+featured: false
 feature:
   kind: ''
   title: ''
@@ -60,4 +104,5 @@ feature:
   challenge: ''
   did: ''
   outcome: ''
+cover_video: ''
 ---
