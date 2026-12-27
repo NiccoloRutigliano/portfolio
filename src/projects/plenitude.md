@@ -5,7 +5,7 @@ group: assist
 time: 1 year
 kicker: Assist Digital · Energy
 list_text: 'Open Energy: customer acquisition across phone, web and app.'
-list_image: /img/plenitude-cover.webp
+list_image: /img/Logo.webp
 lede: 'Open Energy: a digital transformation programme that redesigned customer acquisition
   across in-bound and out-bound phone assistance, web and app, on top of a move from
   the old systems to a new CRM.'
@@ -18,7 +18,7 @@ specs:
   value: 1 year
 - label: Tools
   value: Sketch, Mural, Azure DevOps, MS Teams
-cover: /img/plenitude-cover.webp
+cover: /img/plenitude-cover-brand.webp
 cover_video: ''
 cover_alt: 'Plenitude Open Energy: one app for every channel. A concept diagram where
   phone, web and app acquisition converge into one application and a new CRM, with
@@ -104,4 +104,5 @@ feature:
   challenge: ''
   did: ''
   outcome: ''
+list_contain: true
 ---

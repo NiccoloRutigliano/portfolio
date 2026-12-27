@@ -17,7 +17,7 @@ specs:
   value: 3 months
 - label: Tools
   value: Figma, Miro, InVision, Overflow
-cover: /img/edenred-cover.webp
+cover: /img/edenred-cover-brand.webp
 cover_alt: 'Edenred Customer Portal: buy, manage, self-serve. A concept diagram of
   the main flows, with self-service highlighted.'
 featured: true
