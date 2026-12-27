@@ -27,7 +27,7 @@ cover_alt: Screamer key art
 featured: true
 feature:
   kind: Milestone · Racing game
-  title: "Screamer: a high-octane arcade racer with a bold visual identity."
+  title: "Screamer: an arcade racer with a bold visual identity."
   video: /img/MenuShowcas.mp4
   image_alt: The Menu and navigation showcase in Screamer
   frame_label: The Menus
