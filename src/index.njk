@@ -38,9 +38,9 @@ eleventyExcludeFromCollections: true
       <div class="meta m"><span class="n">{{ loop.index }} / {{ featured.length }}</span><span>{{ f.kind }}</span><span>{{ p.data.time }}</span></div>
       <h3 class="h">{{ f.title }}</h3>
       <dl>
-        <div><dt>Challenge</dt><dd>{{ f.challenge | mdi | safe }}</dd></div>
-        <div><dt>What I did</dt><dd>{{ f.did | mdi | safe }}</dd></div>
-        <div><dt>Outcome</dt><dd>{{ f.outcome | mdi | safe }}</dd></div>
+        <div><dt>Challenge</dt><dd>{{ f.challenge | md | safe }}</dd></div>
+        <div><dt>What I did</dt><dd>{{ f.did | md | safe }}</dd></div>
+        <div><dt>Outcome</dt><dd>{{ f.outcome | md | safe }}</dd></div>
       </dl>
       <a class="vp" href="{{ p.url }}">View project {{ ic.arrow(14) }}</a>
     </div>

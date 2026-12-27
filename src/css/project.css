@@ -17,7 +17,7 @@
 .specs dd{margin:0;font-weight:500}
 @media(max-width:800px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs div:nth-child(3){border-left:0;padding-left:0;margin-left:clamp(20px,3.5vw,48px)}.specs div:nth-child(n+3){border-top:1px solid var(--line)}}
 .cover{position:relative;margin:0;background:#11161a}
-.cover img{display:block;width:100%;height:auto}
+.cover img,.cover video{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;margin-inline:auto}
 .cover .tag{position:absolute;right:16px;top:16px;color:#fff}
 .slot{display:grid;place-items:center;min-height:clamp(220px,32vw,460px);background:repeating-linear-gradient(0deg,transparent 0 23px,rgba(0,30,37,.06) 23px 24px),#ebe4d9;color:var(--mute);text-align:center;padding:24px}
 .slot b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
@@ -38,7 +38,9 @@
 .fig{position:relative;margin:0;padding:clamp(20px,3vw,40px) clamp(20px,3.5vw,48px)}
 .fig+.fig{border-top:1px solid var(--line)}
 .fig .im{position:relative;display:block}
-.fig img{display:block;width:100%;height:auto;background:#fff}
+.fig img,.fig video{display:block;width:100%;height:auto;max-height:85vh;object-fit:contain;background:#fff}
+.fig video{background:#11161a}
+video{max-width:100%}
 .fig .im .box{position:absolute;inset:-9px;border:1.5px solid var(--red);opacity:0;transition:opacity .2s;pointer-events:none}
 .fig .im:hover .box{opacity:1}
 .fig .im .box em{position:absolute;left:-1.5px;top:-25px;background:var(--red2);color:#fff;font:600 11px/1 "IBM Plex Mono",monospace;font-style:normal;padding:6px 7px}

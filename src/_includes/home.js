@@ -46,4 +46,7 @@ sizes();addEventListener('resize',sizes,{passive:true});
 // reveals
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}},{threshold:.2});
 for(const el of document.querySelectorAll('[data-reveal]'))io.observe(el);
+
+// play videos only while on screen
+{const vs=document.querySelectorAll('video');if(vs.length&&'IntersectionObserver' in window){const vo=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!matchMedia('(prefers-reduced-motion: reduce)').matches)e.target.play().catch(()=>{});else e.target.pause();}},{threshold:.15});vs.forEach(v=>{v.pause();vo.observe(v);});}}
 }

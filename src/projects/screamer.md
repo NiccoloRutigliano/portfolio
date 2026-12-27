@@ -167,8 +167,9 @@ sections:
       2026.
 
 
-      [[Add a result tied to the UI: player feedback, review quotes, test
-      findings]]
+      The UI system designed from a blank canvas shipped in the final game:
+      main menu, The Tournament and the race HUD share one identity and one set
+      of modular components.
   - type: points
     label: Learnings
     heading: What I learned
