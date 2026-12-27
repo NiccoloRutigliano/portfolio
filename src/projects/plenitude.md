@@ -78,7 +78,7 @@ sections:
   heading: Outcome
   body: Acquisition flows for the phone-assisted channel and the app, designed sprint
     by sprint around how new products and offers are configured, as part of the move
-    to a single application.
+    to a single application. The new CRM is live.
 - type: points
   label: Learnings
   heading: What I learned

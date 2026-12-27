@@ -24,14 +24,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCur();e
 // layers
 const groups=JSON.parse(document.getElementById('projects-data').textContent);
 const g=document.getElementById('groups');
-g.innerHTML=groups.map(([n,rows])=>`<div class="grp" data-open="true"><button type="button" aria-expanded="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>${esc(n)}</button><ul>${rows.map(([t,y,d,img,href])=>`<li><a href="${esc(href)}" data-t="${esc(t)}" data-y="${esc(y)}" data-d="${esc(d)}" data-g="${esc(n)}" data-img="${esc(img||'')}"><b>${esc(t)}</b><small>${esc(y)}</small></a></li>`).join('')}</ul></div>`).join('');
+g.innerHTML=groups.map(([n,rows])=>`<div class="grp" data-open="true"><button type="button" aria-expanded="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>${esc(n)}</button><ul>${rows.map(([t,y,d,img,href,fit])=>`<li><a href="${esc(href)}" data-fit="${fit?'contain':''}" data-t="${esc(t)}" data-y="${esc(y)}" data-d="${esc(d)}" data-g="${esc(n)}" data-img="${esc(img||'')}"><b>${esc(t)}</b><small>${esc(y)}</small></a></li>`).join('')}</ul></div>`).join('');
 for(const b of g.querySelectorAll('.grp>button'))b.addEventListener('click',()=>{const p=b.parentElement,o=p.dataset.open!=='true';p.dataset.open=o;b.setAttribute('aria-expanded',o);});
 const pimg=document.getElementById('pimg');
 const show=a=>{
   for(const x of g.querySelectorAll('[aria-current]'))x.removeAttribute('aria-current');
   a.setAttribute('aria-current','true');
   const d=a.dataset;
-  pimg.innerHTML=d.img?`<img src="${esc(d.img)}" alt="${esc(d.t)} project screen">`:`<div class="slot m">${esc(d.t)} · image to add</div>`;
+  pimg.innerHTML=d.img?`<img src="${esc(d.img)}" alt="${esc(d.t)} project screen"${d.fit?' class="fit"':''}>`:`<div class="slot m">${esc(d.t)} · image to add</div>`;
   const im=pimg.querySelector('img');if(im&&!reduce){im.style.opacity=0;im.style.transform='scale(1.04)';requestAnimationFrame(()=>requestAnimationFrame(()=>{im.style.opacity=1;im.style.transform='none';}));}
   document.getElementById('pmeta').innerHTML=`<span class="n">${esc(d.g.split(' · ')[0])}</span><span>${esc(d.y)}</span>`;
   document.getElementById('ptitle').textContent=d.t;

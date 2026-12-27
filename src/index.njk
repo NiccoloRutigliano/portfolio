@@ -30,7 +30,7 @@ eleventyExcludeFromCollections: true
   {%- for p in featured %}{% set f = p.data.feature %}
   <article class="case{% if loop.index is even %} flip{% endif %}" data-reveal>
     <div>
-      <div class="sw"><a class="shot" href="{{ p.url }}" aria-label="Open the {{ p.data.title }} case study">{{ ic.media(f.image, f.image_alt, f.video, "background:#fff;object-fit:contain" if f.contain else "") }}<span class="box" aria-hidden="true"><i></i><i></i><i></i><i></i><em>Frame · {{ f.frame_label }}</em></span></a>
+      <div class="sw"><a class="shot" href="{{ p.url }}" aria-label="Open the {{ p.data.title }} case study">{{ ic.media(f.image, f.image_alt, f.video, "background:#fff;object-fit:contain;padding:9% 16%" if f.contain else "") }}<span class="box" aria-hidden="true"><i></i><i></i><i></i><i></i><em>Frame · {{ f.frame_label }}</em></span></a>
       {{ ic.pins(f.pins or [], pinNo) }}{% set pinNo = pinNo + (f.pins or []).length %}</div>
       {%- if f.strip and f.strip.length %}<div class="strip">{% for s in f.strip %}<img src="{{ s.image }}" alt="{{ s.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
     </div>
@@ -63,7 +63,7 @@ eleventyExcludeFromCollections: true
   {%- set data = [] -%}
   {%- for g in site.groups -%}
     {%- set rows = [] -%}
-    {%- for p in collections.projects -%}{%- if p.data.group == g.id -%}{%- set rows = (rows.push([p.data.title, p.data.time, p.data.list_text, ((p.data.list_image | htmlBaseUrl) if p.data.list_image else ""), p.url | htmlBaseUrl]), rows) -%}{%- endif -%}{%- endfor -%}
+    {%- for p in collections.projects -%}{%- if p.data.group == g.id -%}{%- set rows = (rows.push([p.data.title, p.data.time, p.data.list_text, ((p.data.list_image | htmlBaseUrl) if p.data.list_image else ""), p.url | htmlBaseUrl, (true if p.data.list_contain else false)]), rows) -%}{%- endif -%}{%- endfor -%}
     {%- if rows.length -%}{%- set data = (data.push([g.name, rows]), data) -%}{%- endif -%}
   {%- endfor %}
   <script type="application/json" id="projects-data">{{ data | dump | safe }}</script>

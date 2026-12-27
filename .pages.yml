@@ -36,6 +36,7 @@ content:
       - { name: kicker, label: Kicker (e.g. Milestone · Racing game), type: string }
       - { name: list_text, label: Short description (All projects preview), type: text }
       - { name: list_image, label: Preview image (All projects), type: image, options: { media: images } }
+      - { name: list_contain, label: "Preview is a logo (show whole, on white)", type: boolean }
       - { name: lede, label: Intro on the project page, type: text }
       - name: specs
         label: Project facts (Studio, Role, Time, Tools…)
@@ -58,7 +59,7 @@ content:
           - { name: video, label: Main video (optional), type: file, options: { media: images } }
           - { name: image_alt, label: Image description, type: string }
           - { name: frame_label, label: Frame label on hover, type: string }
-          - { name: contain, label: Show the whole image (for diagrams), type: boolean }
+          - { name: contain, label: "Show the whole image on white (logos, diagrams)", type: boolean }
           - name: pins
             label: Note pins on the image
             type: object
