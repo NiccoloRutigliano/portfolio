@@ -18,7 +18,7 @@
     "heading": "Hi, I'm Niccolò.",
     "location": "Milan, Italy",
     "photo": "/img/photo.jpg",
-    "text": "I'm a Senior UX/UI Designer at Milestone, where I've worked on MotoGP 23, MotoGP 24, RIDE 6 and Screamer. Before games, at Assist Digital, I designed banking, energy and welfare services for clients like Edenred, Plenitude and Banca Ifis.\n\nDifferent industries, same job: understand what people need, turn it into flows and screens, and test until it works.",
+    "text": "I'm a Senior UX/UI Designer at Milestone, where I've worked on MotoGP 23, MotoGP 24, RIDE 6 and Screamer. Before games, at Assist Digital, I designed banking, energy and welfare services for clients like Edenred, Plenitude, Banca Ifis and Meta.\n\nDifferent industries, same job: understand what people need, create pleasant and usable products and to make complex systems interactions simple and understandable by considering the real users needs.\n\nEach of my projects is created with and for people, through the knowledge and the involvement of users and customers at every stage of the design process.",
     "facts": [
       {
         "label": "Now",
@@ -30,7 +30,7 @@
       },
       {
         "label": "Off screen",
-        "text": "Kickboxing (1st Dan black belt) and amateur ice hockey"
+        "text": "Kickboxing (1st Dan black belt), Amateur Ice-Hockey player, Biker, Gamer."
       }
     ]
   },
@@ -42,41 +42,45 @@
     "steps": [
       {
         "title": "Requirements",
-        "text": "Read the design requirements and the people behind them."
+        "text": "Study and understand the design requirements and the people behind them."
       },
       {
         "title": "Research",
-        "text": "Benchmark competitors, and not only competitors."
+        "text": "Benchmark competitors, and not only competitors. Do the research of the right solution"
       },
       {
         "title": "The page",
-        "text": "Components, widgets, states and edge cases."
+        "text": "Layout, components, widgets, states, interactions and edge cases."
       },
       {
         "title": "The flows",
-        "text": "How every page connects to the next."
+        "text": "How the full user experience is built page by page."
       },
       {
         "title": "The words",
-        "text": "UX writing, then test, learn and iterate."
+        "text": "UX writing and definiton of content."
+      },
+      {
+        "title": "The test",
+        "text": "UX test, learn, iterate."
       }
     ]
   },
   "talk": {
     "kind": "Talk · Digital Bros Game Academy",
-    "title": "From wireframe to gameplay",
-    "text": "A talk for the academy's students on what a UX/UI designer does in a game studio: the UI team pipeline, how a page goes from requirements to final screen, and the Screamer case study.",
+    "title": "From Wireframe to Gameplay",
+    "text": "A talk for the academy's students on what a UX/UI designer does in a game studio: my experience at Milestone. \nThe UI team pipeline, how a page goes from requirements to final screen, and the Screamer case study.",
     "where": "Digital Bros Game Academy",
     "when": "17 April 2026",
     "language": "Italian",
     "slides_url": "https://canva.link/fespbp663u59xpa",
-    "image": "/img/s_wire.jpg",
-    "image_alt": "Slide from the talk: Screamer wireframes in Figma",
+    "image": "/img/DBGA - Cover.png",
+    "image_alt": "Slide from the talk: From Wireframe to Gameplay",
     "image_label": "Slides · 33 pages"
   },
   "contact": {
     "bubble_bold": "Your turn.",
-    "bubble": "Drop me a comment: a role, a project or a question.",
+    "bubble": "Drop me a comment or a question. Get in touch.",
     "title_line1": "One more",
     "title_line2": "thing"
   }
