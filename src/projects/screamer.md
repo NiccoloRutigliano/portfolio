@@ -2,7 +2,7 @@
 title: Screamer
 order: 1
 group: milestone
-time: 2024–2026
+time: " · 2024–2026"
 kicker: Milestone · Racing game
 list_text: >-
   The reboot of a racing franchise: an arcade racer with a story, fighting-game
