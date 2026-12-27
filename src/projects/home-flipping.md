@@ -71,7 +71,7 @@ sections:
     most interesting projects, designed to bring in contacts and investors.
 
 
-    [[Link to the live site]]'
+    [Visit homeflipping.it ↗](https://www.homeflipping.it/)'
 - type: points
   label: Learnings
   heading: What I learned

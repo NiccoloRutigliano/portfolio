@@ -2,6 +2,13 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 
 const md = markdownIt({ html: false, linkify: false, typographer: false });
+// External links in content open in a new tab.
+const defaultLink = md.renderer.rules.link_open || ((t, i, o, e, self) => self.renderToken(t, i, o));
+md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+  const href = tokens[idx].attrGet("href") || "";
+  if (/^https?:\/\//.test(href)) { tokens[idx].attrSet("target", "_blank"); tokens[idx].attrSet("rel", "noopener"); }
+  return defaultLink(tokens, idx, options, env, self);
+};
 
 // [[text]] marks content still to write: shown as a highlighted placeholder.
 const placeholders = (html) =>
