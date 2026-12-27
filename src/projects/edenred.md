@@ -1,89 +1,93 @@
 ---
-order: 5
 title: Edenred
+order: 5
 group: assist
 time: 3 months
 kicker: Assist Digital · B2B portal
 list_text: Customer Portal redesign, from discovery to delivery.
-list_image: /img/edenred.jpg
-lede: 'Redesign of the B2B portal where companies buy and manage corporate welfare products: meal vouchers, gift vouchers and fuel cards.'
+list_image: /img/Preview.webp
+lede: >-
+  Redesign of the B2B portal where companies buy and manage corporate welfare
+  products: meal vouchers, gift vouchers and fuel cards.
 specs:
-- label: Client
-  value: Edenred
-- label: Role
-  value: UX Designer
-- label: Time
-  value: 3 months
-- label: Tools
-  value: Figma, Miro, InVision, Overflow
-cover: ''
-cover_video: ''
-cover_alt: ''
+  - label: Client
+    value: Edenred
+  - label: Role
+    value: UX Designer
+  - label: Time
+    value: 3 months
+  - label: Tools
+    value: Figma, Miro, InVision, Overflow
 featured: true
 feature:
   kind: Assist Digital · B2B portal
-  title: 'Edenred: a welfare portal rebuilt around self-service'
-  image: /img/edenred.jpg
-  image_alt: User experience flows for the Edenred Customer Portal
+  title: "Edenred: a welfare portal rebuilt around self-service"
+  image: /img/Preview.webp
+  image_alt: "Edenred: a welfare portal rebuilt around self-service"
   frame_label: Customer Portal flows
   contain: true
-  pins:
-  - x: 62
-    y: 20
-    text: 'Every flow mapped before any screen: purchase, management, self-service.'
-  strip: []
-  challenge: Redesign the portal where companies buy and manage meal vouchers, gift vouchers and fuel cards.
-  did: Operator shadowing, interviews and focus groups; card sorting and co-design; think-aloud tests; UX/UI specs and user flows.
-  outcome: A clearer way for client companies to buy and manage their vouchers, with self-service paths at the centre. The new portal went live.
+  challenge: >-
+    Redesign the portal where companies buy and manage meal vouchers, gift
+    vouchers and fuel cards.
+  did: >-
+    Operator shadowing, interviews and focus groups; card sorting and co-design;
+    think-aloud tests; UX/UI pages, specs and user flows.
+  outcome: >-
+    A clearer way for client companies to buy and manage their vouchers, with
+    self-service paths at the centre. The new portal went live.
 sections:
-- type: text
-  label: Challenge
-  heading: Challenge
-  body: 'Reposition and redesign the Customer Portal with a user-centred approach: personalised paths, and interactions that are as self-service as possible.'
-- type: phases
-  label: Approach
-  heading: Agile, in three phases
-  phases:
-  - title: Discovery
-    items:
-    - Kick-off workshop
-    - As-is analysis and customer base mapping
-    - Operator shadowing and interviews
-    - Focus groups
-    - Personas and scenarios
-  - title: Design
-    items:
-    - Card sorting workshop
-    - Co-design workshop
-    - Design concept
-    - MVP definition
-    - User interface
-    - 'User tests: think-aloud and interviews'
-    - Design sprints
-  - title: Delivery
-    items:
-    - UX/UI specs
-    - User flows
-- type: gallery
-  label: Flows
-  frames:
-  - title: Experience flows
-    text: An overview of the experience flows designed for the new portal.
-    image: /img/edenred.jpg
-    size: medium
-    video: ''
-    alt: User experience flows for the new Edenred Customer Portal
-    frame_label: Customer Portal flows
-    tags: []
-    pins:
-    - x: 62
-      y: 20
-      text: 'Every flow mapped before any screen: purchase, management, self-service.'
-- type: text
-  label: Outcome
-  heading: Outcome & learnings
-  body: 'A clearer way for client companies to buy and manage their vouchers, with self-service paths at the centre of the portal. The new portal went live.
+  - type: text
+    label: A whole portal redesign
+    heading: Challenge
+    body: >-
+      Reposition and redesign the Customer Portal with a user-centred approach:
+      personalised paths, and interactions that are as self-service as possible.
+  - type: phases
+    label: Process
+    heading: Agile, in three phases
+    phases:
+      - title: Discovery
+        items:
+          - Kick-off workshop
+          - As-is analysis and customer base mapping
+          - Operator shadowing and interviews
+          - Focus groups
+          - Personas and scenarios
+      - title: Design
+        items:
+          - Card sorting workshop
+          - Co-design workshop
+          - Design concept
+          - MVP definition
+          - User interface
+          - "User tests: think-aloud and interviews"
+          - Design sprints
+      - title: Delivery
+        items:
+          - UX/UI specs
+          - User flows
+  - type: gallery
+    label: Flows
+    frames:
+      - title: Experience flows
+        text: An overview of the experience flows designed for the new portal.
+        image: /img/edenred.jpg
+        alt: User experience flows for the new Edenred Customer Portal
+        frame_label: Customer Portal flows
+        size: medium
+        pins:
+          - x: 62
+            y: 20
+            text: >-
+              Every flow mapped before any screen: purchase, management,
+              self-service.
+  - type: text
+    label: Outcome
+    heading: Outcome & learnings
+    body: >-
+      A clearer way for client companies to buy and manage their vouchers, with
+      self-service paths at the centre of the portal. The new portal went live.
 
 
-    [[One thing you learned]]'
+      [[One thing you learned]]
 ---
