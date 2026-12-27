@@ -10,9 +10,9 @@ eleventyExcludeFromCollections: true
 {%- set total = collections.projects.length -%}
 <main id="top" class="w">
 <section class="frame" id="hero" aria-label="Introduction">
-  <span class="fname m"><b>Home / Hero</b><span>1320 × 640</span><span class="st" id="stage">Final</span></span>
+  <span class="fname m"><b>Home / Hero</b><span id="hsize">1640 × 640</span><span class="st" id="stage">Final</span></span>
   <div class="hero">
-    <h1 class="h" data-wf>{{ h.hero.title_line1 }}<br>{{ h.hero.title_line2 }}<span class="sel ann" aria-hidden="true"><i></i><i></i><i></i><i></i><em>H1 · Barlow Condensed 900</em><u>128 px</u></span><span class="rl v ann" aria-hidden="true">2L</span></h1>
+    <h1 class="h" data-wf>{{ h.hero.title_line1 }}<br>{{ h.hero.title_line2 }}<span class="sel ann" aria-hidden="true"><i></i><i></i><i></i><i></i><em>H1 · Barlow Condensed 900</em><u id="hpx">128 px</u></span><span class="rl v ann" aria-hidden="true">2L</span></h1>
     <aside class="cmt ann" aria-label="Note from Niccolò"><div class="who"><img src="{{ h.about.photo }}" alt=""><b>Niccolò</b><span>just now</span></div>{{ h.hero.comment | mdi | safe }}</aside>
     <div class="intro">
       <p data-wf>{{ h.hero.intro | mdi | safe }}</p>

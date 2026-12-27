@@ -12,7 +12,7 @@ a{color:inherit;text-underline-offset:4px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .h{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;line-height:.88}
 .m{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:12.5px;letter-spacing:.02em;text-transform:uppercase}
-.w{max-width:1320px;margin-inline:auto;padding-inline:max(3.5vw,16px)}
+.w{max-width:1640px;margin-inline:auto;padding-inline:max(3.5vw,16px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 .nav{position:sticky;top:0;z-index:30;background:rgba(245,240,233,.92);backdrop-filter:blur(8px)}

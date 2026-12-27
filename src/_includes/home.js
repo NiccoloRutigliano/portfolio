@@ -39,6 +39,10 @@ const show=a=>{
 };
 for(const a of g.querySelectorAll('li a')){a.addEventListener('mouseenter',()=>show(a));a.addEventListener('focus',()=>show(a));}
 show(g.querySelector('li a'));
+// live frame size and H1 size in the annotations
+const hs=document.getElementById('hsize'),hp=document.getElementById('hpx'),h1=document.querySelector('.hero h1');
+const sizes=()=>{const r=hero.getBoundingClientRect();hs.textContent=Math.round(r.width)+' × '+Math.round(r.height);hp.textContent=Math.round(parseFloat(getComputedStyle(h1).fontSize))+' px';};
+sizes();addEventListener('resize',sizes,{passive:true});
 // reveals
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}},{threshold:.2});
 for(const el of document.querySelectorAll('[data-reveal]'))io.observe(el);
