@@ -1,0 +1,9 @@
+{
+  "layout": "project.njk",
+  "pageCss": "project",
+  "permalink": "/{{ page.fileSlug }}.html",
+  "eleventyComputed": {
+    "pageTitle": "{{ title }} · Niccolò Rutigliano · Senior UX/UI Designer",
+    "pageDescription": "{{ lede }}"
+  }
+}

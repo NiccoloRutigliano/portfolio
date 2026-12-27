@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ pageTitle or (site.name + " · " + site.role) }}</title>
+<meta name="description" content="{{ pageDescription or site.description }}">
+<meta property="og:title" content="{{ pageTitle or (site.name + ' · ' + site.role) }}">
+<meta property="og:description" content="{{ pageDescription or site.description }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/BarlowCondensed-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/{{ pageCss }}.css">
+</head>
+<body>
+{%- set hash = "#" if pageCss == "home" else "/#" %}
+<header class="nav"><div class="w">
+  <a class="brand" href="{{ '#top' if pageCss == 'home' else '/' }}" aria-label="{{ site.name }}, home"><svg width="46" height="28" viewBox="0 0 400 240" aria-hidden="true"><path d="M0 6 L12 6 L262 234 L190 234 Q178 234 168 226 L54 122 L54 234 L0 234 Z" fill="#001e25"/><path fill-rule="evenodd" d="M146 0 H306 A82 80 0 0 1 306 160 H218 V108 H306 A28 28 0 0 0 306 52 H146 Z" fill="#e63a3f"/><path d="M236 150 L306 150 L394 234 L324 234 Z" fill="#e63a3f"/></svg><b>{{ site.name }}</b></a>
+  {%- set arrow = "↓" if pageCss == "home" else "←" %}
+  <a class="nl" href="{{ hash }}work"><span class="m"><span>01 /</span><span>{{ arrow }}</span></span><b>Selected work</b></a>
+  <a class="nl" href="{{ hash }}layers"><span class="m"><span>02 /</span><span>{{ arrow }}</span></span><b>All projects</b></a>
+  <a class="nl" href="{{ hash }}about"><span class="m"><span>03 /</span><span>{{ arrow }}</span></span><b>About</b></a>
+  <a class="nl" href="{{ hash }}contact"><span class="m"><span>04 /</span><span>{{ arrow }}</span></span><b>Contact</b></a>
+</div></header>
+{{ content | safe }}
+</body>
+</html>

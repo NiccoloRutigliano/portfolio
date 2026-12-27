@@ -1,0 +1,66 @@
+---
+layout: base.njk
+---
+{%- import "icons.njk" as ic -%}
+{%- set p = page -%}
+{%- set gname = "" -%}{%- for g in site.groups -%}{%- if g.id == group -%}{%- set gname = g.name -%}{%- endif -%}{%- endfor -%}
+{%- set all = collections.projects -%}
+{%- set idx = 0 -%}{%- for x in all -%}{%- if x.url == page.url -%}{%- set idx = loop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- set nxt = all[(idx + 1) % all.length] -%}
+{%- set ngname = "" -%}{%- for g in site.groups -%}{%- if g.id == nxt.data.group -%}{%- set ngname = g.name -%}{%- endif -%}{%- endfor -%}
+<main class="w">
+<a class="crumb m" href="/#layers">{{ ic.back() }} All projects / {{ gname }}</a>
+<section class="frame" aria-labelledby="t" style="margin-top:44px">
+  <span class="fname m"><b>{{ title }} / Cover</b><span>{{ kicker }}</span></span>
+  <div class="sh"><span class="m">[ 01 ] / {{ kicker }}</span><span class="m">Case study</span></div>
+  <div class="top">
+    <h1 class="h" id="t">{{ title }}<span class="sel" aria-hidden="true"><i></i><i></i><i></i><i></i><em>H1 · Project title</em></span></h1>
+    <p class="lede">{{ lede | mdi | safe }}</p>
+  </div>
+  <dl class="specs" style="margin:0">{% for s in specs %}<div><dt>{{ s.label }}</dt><dd>{{ s.value | mdi | safe }}</dd></div>{% endfor %}</dl>
+  {%- if cover or cover_video %}
+  <figure class="cover">{{ ic.media(cover, cover_alt, cover_video) }}<span class="tag m">[ {{ title }} · cover ]</span></figure>
+  {%- else %}
+  <div class="slot" style="border-top:1px solid var(--line)"><div><b>{{ title }} · cover</b>Image to add</div></div>
+  {%- endif %}
+</section>
+{%- set n = 2 -%}
+{%- for s in sections %}
+{%- if s.type == "quote" %}
+<section class="frame" data-reveal><span class="fname m"><b>{{ title }} / Takeaway</b></span><p class="quote">{{ s.text }} <span>{{ s.accent }}</span></p></section>
+{%- else %}
+<section class="frame"{% if s.type != "gallery" %} data-reveal{% endif %}>
+  <span class="fname m"><b>{{ title }} / {{ s.label }}</b>{% if s.type == "phases" %}<span>{{ s.phases.length }} columns</span>{% elif s.type == "gallery" %}<span>{{ s.frames.length }} frames · hover a frame, tap a pin</span>{% endif %}</span>
+  <div class="sh"><span class="m">[ {{ n | pad2 }} ] / {{ s.label }}</span></div>
+  {%- if s.type == "text" %}
+  <div class="two"><h2 class="h">{{ s.heading }}</h2><div class="body">{{ s.body | md | safe }}</div></div>
+  {%- elif s.type == "points" %}
+  <div class="two"><h2 class="h">{{ s.heading }}</h2><div class="body"><ul>{% for pt in s.points %}<li><span class="m">{{ loop.index | pad2 }}</span><div><b>{{ pt.title }}</b>{{ pt.text | mdi | safe }}</div></li>{% endfor %}</ul></div></div>
+  {%- elif s.type == "phases" %}
+  <div class="two" style="padding-bottom:0"><h2 class="h">{{ s.heading }}</h2><div></div></div>
+  <div class="phases" style="--n:{{ s.phases.length }};margin-top:clamp(24px,3vw,40px)">{% for ph in s.phases %}<section><span class="m" style="color:var(--red2)">{{ loop.index | pad2 }}</span><h3 class="h">{{ ph.title }}</h3><ol>{% for it in ph.items %}<li>{{ it | mdi | safe }}</li>{% endfor %}</ol></section>{% endfor %}</div>
+  {%- elif s.type == "gallery" %}
+  {%- for f in s.frames %}
+  <figure class="fig" data-reveal>
+    {%- if f.image or f.video %}
+    <div class="im">{{ ic.media(f.image, f.alt, f.video) }}<span class="box" aria-hidden="true"><em>Frame · {{ f.frame_label or f.title }}</em></span>{{ ic.pins(f.pins or []) }}</div>
+    {%- else %}
+    <div class="slot"><div><b>{{ f.title }}</b>Image to add</div></div>
+    {%- endif %}
+    <figcaption><b>{{ f.title }}</b><div><p>{{ f.text | mdi | safe }}</p>{% if f.tags and f.tags.length %}<div style="margin-top:12px"><ul>{% for t in f.tags %}<li>{{ t }}</li>{% endfor %}</ul></div>{% endif %}</div></figcaption>
+  </figure>
+  {%- endfor %}
+  {%- endif %}
+</section>
+{%- set n = n + 1 -%}
+{%- endif %}
+{%- endfor %}
+<a class="frame next" href="{{ nxt.url }}" style="margin-top:56px"><span><span class="m">Next project · {{ ngname }}</span><b>{{ nxt.data.title }}</b></span><i>{{ ic.arrow() }}</i></a>
+</main>
+<footer class="w m">© 2026 {{ site.name }} · <a href="/#contact" style="text-transform:none">Get in touch</a></footer>
+<script>
+{const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}},{threshold:.12});
+for(const el of document.querySelectorAll('[data-reveal]'))io.observe(el);}}
+</script>

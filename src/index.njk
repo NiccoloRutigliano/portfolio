@@ -1,0 +1,137 @@
+---
+layout: base.njk
+pageCss: home
+permalink: /index.html
+eleventyExcludeFromCollections: true
+---
+{%- import "icons.njk" as ic -%}
+{%- set h = home -%}
+{%- set featured = [] -%}{%- for p in collections.projects -%}{%- if p.data.featured -%}{%- set featured = (featured.push(p), featured) -%}{%- endif -%}{%- endfor -%}
+{%- set total = collections.projects.length -%}
+<main id="top" class="w">
+<section class="frame" id="hero" aria-label="Introduction">
+  <span class="fname m"><b>Home / Hero</b><span>1320 × 640</span><span class="st" id="stage">Final</span></span>
+  <div class="hero">
+    <h1 class="h" data-wf>{{ h.hero.title_line1 }}<br>{{ h.hero.title_line2 }}<span class="sel ann" aria-hidden="true"><i></i><i></i><i></i><i></i><em>H1 · Barlow Condensed 900</em><u>128 px</u></span><span class="rl v ann" aria-hidden="true">2L</span></h1>
+    <aside class="cmt ann" aria-label="Note from Niccolò"><div class="who"><img src="{{ h.about.photo }}" alt=""><b>Niccolò</b><span>just now</span></div>{{ h.hero.comment | mdi | safe }}</aside>
+    <div class="intro">
+      <p data-wf>{{ h.hero.intro | mdi | safe }}</p>
+      <div class="btns" data-wf><a class="cta" href="#work"><span>{{ h.hero.button_work }}</span><i>{{ ic.arrow() }}</i></a><a class="cta o" href="{{ site.cv }}" download><span>{{ h.hero.button_cv }}</span><i>{{ ic.down() }}</i></a></div>
+    </div>
+  </div>
+  <div class="cur ann" id="cur" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1 L16 9 L9 11 L6 18 Z" fill="#b92532" stroke="#fff" stroke-width="1.5"/></svg><span>Niccolò</span></div>
+</section>
+
+<section class="frame" id="work" aria-labelledby="wh">
+  <span class="fname m"><b>Home / Selected work</b><span>{{ featured.length }} case studies</span></span>
+  <div class="sh"><span class="m">[ 01 ] / Selected work</span><span class="m">{{ featured.length }} of {{ total }} projects</span></div>
+  <div class="wint"><h2 class="h" id="wh">{{ h.selected.title }}</h2><p>{{ h.selected.intro | mdi | safe }}</p></div>
+  {%- set pinNo = 1 -%}
+  {%- for p in featured %}{% set f = p.data.feature %}
+  <article class="case{% if loop.index is even %} flip{% endif %}" data-reveal>
+    <div>
+      <a class="shot" href="{{ p.url }}" aria-label="Open the {{ p.data.title }} case study">{{ ic.media(f.image, f.image_alt, f.video, "background:#fff;object-fit:contain" if f.contain else "") }}<span class="box" aria-hidden="true"><i></i><i></i><i></i><i></i><em>Frame · {{ f.frame_label }}</em></span></a>
+      {{ ic.pins(f.pins or [], pinNo) }}{% set pinNo = pinNo + (f.pins or []).length %}
+      {%- if f.strip and f.strip.length %}<div class="strip">{% for s in f.strip %}<img src="{{ s.image }}" alt="{{ s.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
+    </div>
+    <div>
+      <div class="meta m"><span class="n">{{ loop.index }} / {{ featured.length }}</span><span>{{ f.kind }}</span><span>{{ p.data.time }}</span></div>
+      <h3 class="h">{{ f.title }}</h3>
+      <dl>
+        <div><dt>Challenge</dt><dd>{{ f.challenge | mdi | safe }}</dd></div>
+        <div><dt>What I did</dt><dd>{{ f.did | mdi | safe }}</dd></div>
+        <div><dt>Outcome</dt><dd>{{ f.outcome | mdi | safe }}</dd></div>
+      </dl>
+      <a class="vp" href="{{ p.url }}">View project {{ ic.arrow(14) }}</a>
+    </div>
+  </article>
+  {%- endfor %}
+</section>
+
+<section class="frame" id="layers" aria-labelledby="lh">
+  <span class="fname m"><b>Home / All projects</b><span>Layers</span></span>
+  <div class="sh"><span class="m" id="lh">[ 02 ] / {{ h.all_projects.title }}</span><span class="m">{{ total }} layers · hover to preview</span></div>
+  <div class="lay">
+    <div class="panel"><div class="lhd m" aria-hidden="true"><span>Layer</span><span>Time</span></div><nav aria-label="Project layers" id="groups"></nav></div>
+    <div class="prev" aria-live="polite">
+      <div class="img" id="pimg"></div>
+      <div class="meta m" id="pmeta"></div>
+      <h3 class="h" id="ptitle"></h3>
+      <p id="pdesc"></p>
+    </div>
+  </div>
+  {%- set data = [] -%}
+  {%- for g in site.groups -%}
+    {%- set rows = [] -%}
+    {%- for p in collections.projects -%}{%- if p.data.group == g.id -%}{%- set rows = (rows.push([p.data.title, p.data.time, p.data.list_text, ((p.data.list_image | htmlBaseUrl) if p.data.list_image else ""), p.url | htmlBaseUrl]), rows) -%}{%- endif -%}{%- endfor -%}
+    {%- if rows.length -%}{%- set data = (data.push([g.name, rows]), data) -%}{%- endif -%}
+  {%- endfor %}
+  <script type="application/json" id="projects-data">{{ data | dump | safe }}</script>
+</section>
+
+<div class="group" id="about" role="region" aria-label="About">
+  <span class="gname m"><b>Section · [ 03 ] About</b><span>3 frames</span></span>
+<section class="frame" aria-labelledby="ah">
+  <span class="fname m"><b>About / Who I am</b><span>Auto layout · horizontal</span></span>
+  <div class="sh"><span class="m">[ 03.1 ] / Who I am</span><span class="m">{{ h.about.location }}</span></div>
+  <div class="about">
+    <img src="{{ h.about.photo }}" alt="Portrait of {{ site.name }}" loading="lazy">
+    <div>
+      <h2 class="h" id="ah">{{ h.about.heading }}</h2>
+      {{ h.about.text | md | safe }}
+      <ul class="facts">{% for f in h.about.facts %}
+        <li><span class="m">{{ f.label }}</span><span>{{ f.text | mdi | safe }}</span></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="frame" id="process" aria-labelledby="ph">
+  <span class="fname m"><b>About / How I work</b><span>Auto layout · vertical</span></span>
+  <div class="sh"><span class="m">[ 03.2 ] / How I work</span><span class="m">Games or banking</span></div>
+  <div class="proc">
+    <div>
+      <h2 class="h" id="ph">{{ h.process.heading_line1 }}<br>{{ h.process.heading_line2 }}</h2>
+      <p class="quote">{{ h.process.quote }} <span>{{ h.process.quote_accent }}</span></p>
+    </div>
+    <ol>{% for s in h.process.steps %}
+      <li><span class="m">{{ loop.index | pad2 }}</span><div><b>{{ s.title }}</b>{{ s.text | mdi | safe }}</div></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="frame" id="talk" aria-labelledby="th">
+  <span class="fname m"><b>About / Talk</b><span>Slides linked</span></span>
+  <div class="sh"><span class="m">[ 03.3 ] / Talk</span><span class="m">Guest talk</span></div>
+  <div class="talk">
+    <div>
+      <span class="m kind">{{ h.talk.kind }}</span>
+      <h2 class="h" id="th">{{ h.talk.title }}</h2>
+      <p style="margin:0 0 22px;max-width:52ch;font-size:17px">{{ h.talk.text | mdi | safe }}</p>
+      <dl><dt>Where</dt><dd>{{ h.talk.where }}</dd><dt>When</dt><dd>{{ h.talk.when }}</dd><dt>Language</dt><dd>{{ h.talk.language }}</dd></dl>
+      <a class="cta" href="{{ h.talk.slides_url }}" target="_blank" rel="noopener" style="margin-top:26px"><span>View the slides</span><i>{{ ic.arrow() }}</i></a>
+    </div>
+    <a class="deck" href="{{ h.talk.slides_url }}" target="_blank" rel="noopener" aria-label="Open the talk slides"><img src="{{ h.talk.image }}" alt="{{ h.talk.image_alt }}" loading="lazy"><span class="box" aria-hidden="true"><em>{{ h.talk.image_label }}</em></span></a>
+  </div>
+</section>
+</div>
+
+<section class="frame end" id="contact" aria-labelledby="ch">
+  <span class="fname m"><b>Home / Contact</b><span>Last frame</span></span>
+  <div class="in">
+    <div>
+      <div class="bub ann"><b>{{ h.contact.bubble_bold }}</b> {{ h.contact.bubble }}</div>
+      <h2 class="h" id="ch">{{ h.contact.title_line1 }}<br>{{ h.contact.title_line2 }}<span>.</span></h2>
+      <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+      <a class="cta" href="{{ site.linkedin }}" target="_blank" rel="noopener"><span>LinkedIn</span><i>{{ ic.arrow() }}</i></a>
+      <a class="cta" href="{{ site.cv }}" download><span>Download CV</span><i>{{ ic.down() }}</i></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="w m">© 2026 {{ site.name }}</footer>
+<script>
+{% include "home.js" %}
+</script>

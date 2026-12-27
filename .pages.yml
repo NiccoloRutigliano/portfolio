@@ -1,0 +1,231 @@
+# Pages CMS configuration: edit texts, images and videos from https://app.pagescms.org
+# Tip: write [[text]] anywhere to show it as a highlighted placeholder ("still to write").
+media:
+  - name: images
+    label: Images and videos
+    input: src/img
+    output: /img
+  - name: files
+    label: Files (CV)
+    input: src/files
+    output: /files
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/projects
+    filename: "{primary}.md"
+    exclude: [projects.json]
+    view:
+      fields: [title, group, time, featured, order]
+      sort: [order, title]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: order, label: Order (1 = first), type: number }
+      - name: group
+        label: Group
+        type: select
+        options:
+          values:
+            - { value: milestone, label: "Milestone · video games" }
+            - { value: assist, label: "Assist Digital · digital services" }
+            - { value: personal, label: Personal }
+      - { name: time, label: Time (shown in All projects), type: string }
+      - { name: kicker, label: Kicker (e.g. Milestone · Racing game), type: string }
+      - { name: list_text, label: Short description (All projects preview), type: text }
+      - { name: list_image, label: Preview image (All projects), type: image, options: { media: images } }
+      - { name: lede, label: Intro on the project page, type: text }
+      - name: specs
+        label: Project facts (Studio, Role, Time, Tools…)
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Value, type: string }
+      - { name: cover, label: Cover image, type: image, options: { media: images } }
+      - { name: cover_video, label: Cover video (mp4, optional – plays muted in a loop), type: file, options: { media: images } }
+      - { name: cover_alt, label: Cover description (for screen readers), type: string }
+      - { name: featured, label: Show in Selected work on the home page, type: boolean }
+      - name: feature
+        label: Selected work card (only if featured)
+        type: object
+        fields:
+          - { name: kind, label: Kicker, type: string }
+          - { name: title, label: Card title, type: string }
+          - { name: image, label: Main image, type: image, options: { media: images } }
+          - { name: video, label: Main video (optional), type: file, options: { media: images } }
+          - { name: image_alt, label: Image description, type: string }
+          - { name: frame_label, label: Frame label on hover, type: string }
+          - { name: contain, label: Show the whole image (for diagrams), type: boolean }
+          - name: pins
+            label: Note pins on the image
+            type: object
+            list: true
+            fields:
+              - { name: x, label: Horizontal position (% from left), type: number }
+              - { name: y, label: Vertical position (% from top), type: number }
+              - { name: text, label: Note, type: text }
+          - name: strip
+            label: Small images under the main one (max 3)
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image, options: { media: images } }
+              - { name: alt, label: Description, type: string }
+          - { name: challenge, label: Challenge, type: text }
+          - { name: did, label: What I did, type: text }
+          - { name: outcome, label: Outcome, type: text }
+      - name: sections
+        label: Page sections (in order)
+        type: object
+        list: true
+        fields:
+          - name: type
+            label: Section type
+            type: select
+            options:
+              values:
+                - { value: text, label: "Text (heading + paragraphs)" }
+                - { value: points, label: "Numbered points" }
+                - { value: phases, label: "Phases in columns" }
+                - { value: gallery, label: "Images / videos with captions" }
+                - { value: quote, label: "Big quote" }
+          - { name: label, label: "Section label (e.g. Challenge)", type: string }
+          - { name: heading, label: "Heading (Text, Points, Phases)", type: string }
+          - { name: body, label: "Text (Text sections – Markdown, blank line = new paragraph)", type: text }
+          - name: points
+            label: Points (Numbered points)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - name: phases
+            label: Phases (Phases in columns)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Phase title, type: string }
+              - { name: items, label: Steps, type: string, list: true }
+          - name: frames
+            label: Frames (Images / videos)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Caption, type: text }
+              - { name: image, label: Image, type: image, options: { media: images } }
+              - { name: video, label: Video (mp4, optional), type: file, options: { media: images } }
+              - { name: alt, label: Description, type: string }
+              - { name: frame_label, label: Frame label on hover, type: string }
+              - { name: tags, label: Tags, type: string, list: true }
+              - name: pins
+                label: Note pins
+                type: object
+                list: true
+                fields:
+                  - { name: x, label: Horizontal position (% from left), type: number }
+                  - { name: y, label: Vertical position (% from top), type: number }
+                  - { name: text, label: Note, type: text }
+          - { name: text, label: "Quote text (Big quote)", type: string }
+          - { name: accent, label: "Quote words in red (Big quote)", type: string }
+
+  - name: home
+    label: Home page
+    type: file
+    path: src/_data/home.json
+    fields:
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - { name: title_line1, label: Title – line 1, type: string }
+          - { name: title_line2, label: Title – line 2, type: string }
+          - { name: comment, label: Comment bubble, type: text }
+          - { name: intro, label: Intro text, type: text }
+          - { name: button_work, label: Button – work, type: string }
+          - { name: button_cv, label: Button – CV, type: string }
+      - name: selected
+        label: Selected work
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: intro, label: Intro, type: text }
+      - name: all_projects
+        label: All projects
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+      - name: about
+        label: About – Who I am
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: location, label: Location, type: string }
+          - { name: photo, label: Photo, type: image, options: { media: images } }
+          - { name: text, label: Text (blank line = new paragraph), type: text }
+          - name: facts
+            label: Facts
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: text, label: Text, type: string }
+      - name: process
+        label: About – How I work
+        type: object
+        fields:
+          - { name: heading_line1, label: Heading – line 1, type: string }
+          - { name: heading_line2, label: Heading – line 2, type: string }
+          - { name: quote, label: Quote, type: string }
+          - { name: quote_accent, label: Quote – words in red, type: string }
+          - name: steps
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: string }
+      - name: talk
+        label: About – Talk
+        type: object
+        fields:
+          - { name: kind, label: Label, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: where, label: Where, type: string }
+          - { name: when, label: When, type: string }
+          - { name: language, label: Language, type: string }
+          - { name: slides_url, label: Slides link, type: string }
+          - { name: image, label: Image, type: image, options: { media: images } }
+          - { name: image_alt, label: Image description, type: string }
+          - { name: image_label, label: Label on hover, type: string }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: bubble_bold, label: Bubble – bold part, type: string }
+          - { name: bubble, label: Bubble – text, type: string }
+          - { name: title_line1, label: Title – line 1, type: string }
+          - { name: title_line2, label: Title – line 2, type: string }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: src/_data/site.json
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: role, label: Role, type: string }
+      - { name: description, label: Description for Google and link previews, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: linkedin, label: LinkedIn URL, type: string }
+      - { name: cv, label: CV (PDF), type: file, options: { media: files } }
+      - name: groups
+        label: Project groups
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID (do not change), type: string, readonly: true }
+          - { name: name, label: Name shown, type: string }
