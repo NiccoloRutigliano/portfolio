@@ -22,7 +22,7 @@ featured: true
 feature:
   kind: Assist Digital · B2B portal
   title: "Edenred: a welfare portal rebuilt around self-service"
-  image: /img/Preview.webp
+  image: /img/Title.png
   image_alt: "Edenred: a welfare portal rebuilt around self-service"
   frame_label: Customer Portal flows
   contain: true
