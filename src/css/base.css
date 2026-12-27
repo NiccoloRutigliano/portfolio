@@ -23,7 +23,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .nl .m{color:var(--mute);font-size:11px;display:flex;justify-content:space-between}
 .nl b{font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.03em;white-space:nowrap;transition:color .2s}
 .nl:hover b{color:var(--red2)}
-@media(max-width:900px){.nl{display:none}}
+@media(max-width:900px){.nav .w{gap:14px;align-items:center}.nl{min-width:0}.nl .m{display:none}.nl b{font-size:17px;letter-spacing:-.01em}}
+@media(max-width:600px){.brand b{display:none}.brand svg{width:38px;height:23px}.nav .w{gap:12px;padding-block:12px 10px}.nl b{font-size:16px}}
+@media(max-width:360px){.nl b{font-size:14px}}
 
 .frame{position:relative;margin-top:56px;background:var(--fr);box-shadow:0 0 0 1px var(--line)}
 .frame>.fname{position:absolute;left:0;top:-24px;display:flex;gap:10px;align-items:center;color:var(--mute);font-size:11.5px}

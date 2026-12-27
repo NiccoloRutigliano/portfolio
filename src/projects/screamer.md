@@ -81,7 +81,7 @@ sections:
   frames:
   - title: Wireframes
     text: Every page starts as a wireframe in Figma, building the Design System and
-      declining it into components, widgets, states and edge cases.
+      breaking it down into components, widgets, states and edge cases.
     image: /img/s_wire.jpg
     alt: Screamer wireframes in Figma
     frame_label: Figma · wireframes
