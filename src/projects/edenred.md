@@ -86,7 +86,12 @@ sections:
     heading: Outcome & learnings
     body: >-
       A clearer way for client companies to buy and manage their vouchers, with
-      self-service paths at the centre of the portal. The new portal went live.
+      self-service paths at the centre of the portal.
+
+
+      The MVP was validated with users through think-aloud tests and interviews,
+      then handed over to development with complete UX/UI specs and user flows.
+      The new portal went live.
 
 
       [[One thing you learned]]
