@@ -138,7 +138,7 @@ sections:
       without adding steps.'
   - title: New features, new structure
     text: A reworked career meant designing a new structure and a dedicated UI around
-      a new system, with user testing during development.
+      a new system.
 - type: points
   label: Learnings
   heading: What I learned

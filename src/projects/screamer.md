@@ -40,9 +40,9 @@ feature:
   challenge: 'A story-driven arcade racer with fighting-game mechanics and a ''90s
     anime look: design its whole UI from scratch with a bold visual identity, and
     keep races readable without overload.'
-  did: 'Built a design system from scratch, then every page on top of it: wireframes,
-    components and states in Figma, user flows in FigJam, in-game copy and support
-    to implementation in Unreal Engine 5.
+  did: 'Built a design system from scratch, with accessibility in mind from the start,
+    then every page on top of it: wireframes, components and states in Figma, user
+    flows in FigJam, in-game copy and support to implementation in Unreal Engine 5.
 
 
     As UI point of contact, I coordinated the UI team''s work with the Lead Designer.'
@@ -58,6 +58,9 @@ sections:
       game.
   - title: Original, on style
     text: An original UI that carries the game's '90s anime style into every screen.
+  - title: Accessible from the start
+    text: Design every screen with accessibility in mind, so the game works for more
+      players.
   - title: A HUD that reads at speed
     text: Everything a racer needs, readable at a glance, without overload.
   - title: A wider team
@@ -170,6 +173,9 @@ sections:
   - title: Design system from scratch
     text: A modular, scalable set of components, widgets and states, defined before
       the screens and reused on every page.
+  - title: Accessible by design
+    text: 'Accessibility was part of the brief from the first wireframe, not a layer
+      added at the end: menus and HUD were designed to work for more players.'
   - title: Information at a glance
     text: 'A HUD that stays readable at 300 km/h is the same problem as a dashboard
       read in two seconds: hierarchy, position, meaning.'

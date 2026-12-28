@@ -145,8 +145,9 @@ sections:
   - title: Translating a brand language
     text: Turning TV broadcast graphics into an interactive UI is adapting an existing
       visual identity to a product.
-  - title: Coordination and testing
-    text: UI point of contact for the team, with user testing during development.
+  - title: Coordinating the UI work
+    text: As UI point of contact, I helped the Lead Designer plan and coordinate the
+      UI team.
 - type: points
   label: Learnings
   heading: What I learned
