@@ -76,6 +76,41 @@ sections:
     - Focus-centered
     - Simple flows
     pins: []
+- type: gallery
+  label: Career & HUD
+  frames:
+  - title: Career hub
+    text: 'The new career gets its own UI: the next round, the rider and the standings,
+      all on one screen.'
+    image: /img/mgp23-career.webp
+    video: ''
+    alt: MotoGP 23 career hub with the next round, the rider and the standings
+    frame_label: Career · hub
+    size: full
+    tags:
+    - Dedicated career UI
+    - Focus-centered
+    pins:
+    - x: 71
+      y: 46
+      text: Standings at a glance, without leaving the hub.
+    - x: 1
+      y: 76
+      text: 'One clear next step: the next round.'
+  - title: Race HUD
+    text: 'A clean race HUD: positions, gaps and lap times where the eye expects them.'
+    image: /img/mgp23-hud.webp
+    video: ''
+    alt: MotoGP 23 race HUD on the final lap
+    frame_label: Race HUD
+    size: full
+    tags:
+    - Readability
+    - Minimal
+    pins:
+    - x: 1
+      y: 6
+      text: Timing tower with positions and gaps.
 - type: text
   label: Outcome
   heading: Outcome
