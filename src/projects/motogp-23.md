@@ -79,8 +79,18 @@ sections:
 - type: text
   label: Outcome
   heading: Outcome
-  body: A new, minimal UI and navigation for the series, with visual assistance built
+  body: 'A new, minimal UI and navigation for the series, with visual assistance built
     into the menus, simple flows and a dedicated UI for the new career.
+
+
+    **What the press said**
+
+
+    > “…the menus are a lot sleeker than before”
+
+    >
+
+    > — [RacingGames.gg](https://racinggames.gg/motogp/motogp-23-review-the-best-career-mode-weve-seen-on-two-wheels)'
 - type: points
   label: Learnings
   heading: What I learned

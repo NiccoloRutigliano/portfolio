@@ -71,3 +71,7 @@ footer{padding-block:28px 40px;color:var(--mute)}
 
 .fig-medium .im{max-width:min(100%,760px)}
 .fig-small .im{max-width:min(100%,480px)}
+.two .body blockquote{margin:10px 0 16px;padding:2px 0 2px 16px;border-left:2px solid var(--red)}
+.two .body blockquote p{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.two .body blockquote p+p,.two .body blockquote p a{font:500 12px/1.4 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.03em}
+.two .body blockquote a{color:var(--mute)}

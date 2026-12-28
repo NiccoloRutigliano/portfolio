@@ -43,7 +43,8 @@ feature:
   did: "A whole Design System to build wireframes, widgets, components and states\
     \ for every page in Figma, user flows in FigJam, in-game copy, and support to\
     \ UI implementation in Unreal Engine 5. \nUI point of contact for the UI team."
-  outcome: Nominated for Best Sports/Racing Game at The Game Awards 2026.
+  outcome: Nominated for Best Sports/Racing Game at The Game Awards 2026. “The menus
+    are slick and super-polished.” ([The Drive](https://thedrive.com/news/screamer-review-a-new-benchmark-for-racing-game-artistry))
 sections:
 - type: points
   label: Challenge
@@ -141,7 +142,24 @@ sections:
 
 
     The UI system designed from a blank canvas shipped in the final game: main menu,
-    The Tournament and the race HUD share one identity and one set of modular components.'
+    The Tournament and the race HUD share one identity and one set of modular components.
+
+
+    **What the press said**
+
+
+    > “The menus are slick and super-polished.”
+
+    >
+
+    > — [The Drive](https://thedrive.com/news/screamer-review-a-new-benchmark-for-racing-game-artistry)
+
+
+    > “…some stylish UI work.”
+
+    >
+
+    > — [GamerGuides](https://www.gamerguides.com/screamer/reviews/arcade-racer-with-a-lot-to-say)'
 - type: points
   label: Learnings
   heading: What I learned

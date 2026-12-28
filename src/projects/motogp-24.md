@@ -116,8 +116,25 @@ sections:
 - type: text
   label: Outcome
   heading: Outcome
-  body: A UI that speaks the language of the broadcast, from the menus to the race
+  body: 'A UI that speaks the language of the broadcast, from the menus to the race
     HUD, and a pit box where every option sits next to what it changes.
+
+
+    **What the press said**
+
+
+    > “The menus themselves feel slick”
+
+    >
+
+    > — [GamerMatters](https://gamermatters.com/motogp-24-review/)
+
+
+    > “…the UI was super simple to use and made customising super simplistic.”
+
+    >
+
+    > — [MKAU Gaming](https://www.mkaugaming.com/all-review-list/motogp-24-xbox-series-x-review/)'
 - type: points
   label: Learnings
   heading: What I learned
