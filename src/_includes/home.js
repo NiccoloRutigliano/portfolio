@@ -8,8 +8,10 @@ const st=document.getElementById('stage');
 if(!reduce){
   root.classList.add('js');body.classList.add('wf');st.textContent='Wireframe';
   requestAnimationFrame(()=>body.classList.add('stage'));
-  setTimeout(()=>{body.classList.remove('wf');body.classList.add('mk');st.textContent='Mockup';},900);
-  setTimeout(()=>{body.classList.remove('mk');st.textContent='Final';},1700);
+  const t1=setTimeout(()=>{body.classList.remove('wf');body.classList.add('mk');st.textContent='Mockup';},1150);
+  const t2=setTimeout(()=>{body.classList.remove('mk');st.textContent='Final';},1650);
+  const fin=()=>{clearTimeout(t1);clearTimeout(t2);body.classList.remove('wf','mk');st.textContent='Final';};
+  ['pointerdown','keydown','wheel','touchstart'].forEach(e=>addEventListener(e,fin,{passive:true,once:true}));
 }
 // collaborator cursor: one long eased glide per point, like a real collaborator
 const cur=document.getElementById('cur'),hero=document.getElementById('hero');

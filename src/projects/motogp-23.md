@@ -127,6 +127,19 @@ sections:
 
     > — [RacingGames.gg](https://racinggames.gg/motogp/motogp-23-review-the-best-career-mode-weve-seen-on-two-wheels)'
 - type: points
+  label: Beyond games
+  heading: Skills that travel
+  points:
+  - title: Redesign at scale
+    text: Replacing the UI of an existing product across every menu, with a minimal
+      style and simpler flows.
+  - title: Guidance without friction
+    text: 'Visual assistance in the menus is onboarding by design: it guides users
+      without adding steps.'
+  - title: New features, new structure
+    text: A reworked career meant designing a new structure and a dedicated UI around
+      a new system, with user testing during development.
+- type: points
   label: Learnings
   heading: What I learned
   points:

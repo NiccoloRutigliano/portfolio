@@ -40,9 +40,12 @@ feature:
   challenge: 'A story-driven arcade racer with fighting-game mechanics and a ''90s
     anime look: design its whole UI from scratch with a bold visual identity, and
     keep races readable without overload.'
-  did: "A whole Design System to build wireframes, widgets, components and states\
-    \ for every page in Figma, user flows in FigJam, in-game copy, and support to\
-    \ UI implementation in Unreal Engine 5. \nUI point of contact for the UI team."
+  did: 'Built a design system from scratch, then every page on top of it: wireframes,
+    components and states in Figma, user flows in FigJam, in-game copy and support
+    to implementation in Unreal Engine 5.
+
+
+    As UI point of contact, I coordinated the UI team''s work with the Lead Designer.'
   outcome: Nominated for Best Sports/Racing Game at The Game Awards 2026. “The menus
     are slick and super-polished.” ([The Drive](https://thedrive.com/news/screamer-review-a-new-benchmark-for-racing-game-artistry))
 sections:
@@ -160,6 +163,19 @@ sections:
     >
 
     > — [GamerGuides](https://www.gamerguides.com/screamer/reviews/arcade-racer-with-a-lot-to-say)'
+- type: points
+  label: Beyond games
+  heading: Skills that travel
+  points:
+  - title: Design system from scratch
+    text: A modular, scalable set of components, widgets and states, defined before
+      the screens and reused on every page.
+  - title: Information at a glance
+    text: 'A HUD that stays readable at 300 km/h is the same problem as a dashboard
+      read in two seconds: hierarchy, position, meaning.'
+  - title: Leading across disciplines
+    text: As UI point of contact, planning and coordinating UI work with game design,
+      art and development.
 - type: points
   label: Learnings
   heading: What I learned

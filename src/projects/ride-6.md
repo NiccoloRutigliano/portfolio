@@ -84,6 +84,19 @@ sections:
     Ride Festival. Defined in pre-production with the UI squad, it made it into the
     final game.
 - type: points
+  label: Beyond games
+  heading: Skills that travel
+  points:
+  - title: Concepts before commitment
+    text: Exploring and choosing navigation concepts early, in a small squad, before
+      production builds on them.
+  - title: UI inside a 3D space
+    text: Designing navigation that lives in a 3D scene, the same challenge as spatial,
+      immersive or product-configurator experiences.
+  - title: Simple over spectacular
+    text: Keeping the structure short and predictable so the 3D adds value instead
+      of getting in the way.
+- type: points
   label: Learnings
   heading: What I learned
   points:

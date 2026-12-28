@@ -136,6 +136,18 @@ sections:
 
     > — [MKAU Gaming](https://www.mkaugaming.com/all-review-list/motogp-24-xbox-series-x-review/)'
 - type: points
+  label: Beyond games
+  heading: Skills that travel
+  points:
+  - title: Information architecture
+    text: 'Placing every option next to what it changes is IA work: the same thinking
+      behind any complex settings or configuration flow.'
+  - title: Translating a brand language
+    text: Turning TV broadcast graphics into an interactive UI is adapting an existing
+      visual identity to a product.
+  - title: Coordination and testing
+    text: UI point of contact for the team, with user testing during development.
+- type: points
   label: Learnings
   heading: What I learned
   points:

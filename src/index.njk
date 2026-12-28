@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
 {%- set featured = [] -%}{%- for p in collections.projects -%}{%- if p.data.featured -%}{%- set featured = (featured.push(p), featured) -%}{%- endif -%}{%- endfor -%}
 {%- set total = collections.projects.length -%}
 <main id="top" class="w">
-<section class="frame" id="hero" aria-label="Introduction">
+<section class="frame" id="hero" aria-label="Introduction" data-intro>
   <span class="fname m"><b>Home / Hero</b><span id="hsize">1640 × 640</span><span class="st" id="stage">Final</span></span>
   <div class="hero">
     <h1 class="h" data-wf>{{ h.hero.title_line1 }}<br>{{ h.hero.title_line2 }}<span class="sel ann" aria-hidden="true"><i></i><i></i><i></i><i></i><em>H1 · Barlow Condensed 900</em><u id="hpx">128 px</u></span><span class="rl v ann" aria-hidden="true">2L</span></h1>

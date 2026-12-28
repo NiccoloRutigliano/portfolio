@@ -10,7 +10,7 @@ layout: base.njk
 {%- set ngname = "" -%}{%- for g in site.groups -%}{%- if g.id == nxt.data.group -%}{%- set ngname = g.name -%}{%- endif -%}{%- endfor -%}
 <main class="w">
 <a class="crumb m" href="/#layers">{{ ic.back() }} All projects / {{ gname }}</a>
-<section class="frame" aria-labelledby="t" style="margin-top:44px">
+<section class="frame" aria-labelledby="t" style="margin-top:44px" data-intro>
   <span class="fname m"><b>{{ title }} / Cover</b><span>{{ kicker }}</span></span>
   <div class="sh"><span class="m">[ 01 ] / {{ kicker }}</span><span class="m">Case study</span></div>
   <div class="top">
