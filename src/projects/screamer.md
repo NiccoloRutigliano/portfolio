@@ -59,8 +59,8 @@ sections:
   - title: Original, on style
     text: An original UI that carries the game's '90s anime style into every screen.
   - title: Accessible from the start
-    text: Design every screen with accessibility in mind, so the game works for more
-      players.
+    text: Give more players a way in, from one-hand controls to colour-blindness filters,
+      and design every screen around those options.
   - title: A HUD that reads at speed
     text: Everything a racer needs, readable at a glance, without overload.
   - title: A wider team
@@ -174,8 +174,9 @@ sections:
     text: A modular, scalable set of components, widgets and states, defined before
       the screens and reused on every page.
   - title: Accessible by design
-    text: 'Accessibility was part of the brief from the first wireframe, not a layer
-      added at the end: menus and HUD were designed to work for more players.'
+    text: 'Accessibility was in the brief from the first wireframe: adjustable game
+      speed in offline modes, a one-hand controller layout, menu text size, colour-blindness
+      filters and cutscene subtitles.'
   - title: Information at a glance
     text: 'A HUD that stays readable at 300 km/h is the same problem as a dashboard
       read in two seconds: hierarchy, position, meaning.'
